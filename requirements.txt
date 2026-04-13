@@ -1,0 +1,8 @@
+
+
+streamlit==1.28.1
+python-json-logger==2.0.7
+
+# For future backends
+flask==3.0.0
+fastapi==0.104.1

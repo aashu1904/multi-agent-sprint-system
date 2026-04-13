@@ -1,0 +1,224 @@
+2026-04-13 11:06:03,585 - orchestrator - INFO - Orchestrator initialized with seed: 42
+2026-04-13 11:06:03,586 - orchestrator - INFO - Created ticket: TICKET-B6781B16
+2026-04-13 11:06:03,586 - orchestrator - INFO - Started run: RUN-54521572 for ticket: TICKET-B6781B16
+2026-04-13 11:06:03,586 - orchestrator - INFO - === ITERATION 1 ===
+2026-04-13 11:06:03,587 - orchestrator - INFO - Current state: BACKLOG
+2026-04-13 11:06:03,587 - orchestrator - INFO - Executing BACKLOG state
+2026-04-13 11:06:03,587 - agents.base_agent - INFO - ProductManagerAgent executed for ticket TICKET-B6781B16
+2026-04-13 11:06:03,587 - agents.base_agent - INFO - Created spec_v1 in ticket TICKET-B6781B16
+2026-04-13 11:06:03,587 - state_machine.machine - INFO - Ticket TICKET-B6781B16: BACKLOG -> PLANNING (Agent: ProductManagerAgent)
+2026-04-13 11:06:03,589 - orchestrator - INFO - === ITERATION 2 ===
+2026-04-13 11:06:03,589 - orchestrator - INFO - Current state: PLANNING
+2026-04-13 11:06:03,589 - orchestrator - INFO - Executing PLANNING state
+2026-04-13 11:06:03,589 - agents.base_agent - INFO - PlannerAgent executed for ticket TICKET-B6781B16
+2026-04-13 11:06:03,589 - agents.base_agent - INFO - Created plan_v1 in ticket TICKET-B6781B16
+2026-04-13 11:06:03,589 - state_machine.machine - INFO - Ticket TICKET-B6781B16: PLANNING -> DEVELOPMENT (Agent: PlannerAgent)
+2026-04-13 11:06:03,590 - orchestrator - INFO - === ITERATION 3 ===
+2026-04-13 11:06:03,590 - orchestrator - INFO - Current state: DEVELOPMENT
+2026-04-13 11:06:03,590 - orchestrator - INFO - Executing DEVELOPMENT state
+2026-04-13 11:06:03,590 - agents.base_agent - INFO - DeveloperAgent executed for ticket TICKET-B6781B16
+2026-04-13 11:06:03,590 - agents.base_agent - INFO - Created code_v1 in ticket TICKET-B6781B16
+2026-04-13 11:06:03,590 - agents.base_agent - INFO - Created test_v1 in ticket TICKET-B6781B16
+2026-04-13 11:06:03,590 - state_machine.machine - INFO - Ticket TICKET-B6781B16: DEVELOPMENT -> REVIEW (Agent: DeveloperAgent)
+2026-04-13 11:06:03,590 - orchestrator - INFO - === ITERATION 4 ===
+2026-04-13 11:06:03,591 - orchestrator - INFO - Current state: REVIEW
+2026-04-13 11:06:03,591 - orchestrator - INFO - Executing REVIEW state
+2026-04-13 11:06:03,591 - agents.base_agent - INFO - ReviewerAgent executed for ticket TICKET-B6781B16
+2026-04-13 11:06:03,591 - orchestrator - INFO - Code approved - moving to DONE
+2026-04-13 11:06:03,591 - state_machine.machine - INFO - Ticket TICKET-B6781B16: REVIEW -> DONE (Agent: ReviewerAgent)
+2026-04-13 11:06:03,591 - orchestrator - INFO - Ticket reached DONE state
+2026-04-13 11:06:03,591 - agents.base_agent - INFO - EvaluatorAgent executed for ticket TICKET-B6781B16
+2026-04-13 11:06:03,591 - orchestrator - INFO - Sprint completed in 4 iterations
+2026-04-13 11:06:03,595 - orchestrator - INFO - Run saved to logs/RUN-54521572.json
+2026-04-13 11:06:40,970 - orchestrator - INFO - Orchestrator initialized with seed: 42
+2026-04-13 11:06:40,971 - orchestrator - INFO - Created ticket: TICKET-10A4649B
+2026-04-13 11:06:40,971 - orchestrator - INFO - Started run: RUN-5B0F67B1 for ticket: TICKET-10A4649B
+2026-04-13 11:06:40,971 - orchestrator - INFO - === ITERATION 1 ===
+2026-04-13 11:06:40,971 - orchestrator - INFO - Current state: BACKLOG
+2026-04-13 11:06:40,971 - orchestrator - INFO - Executing BACKLOG state
+2026-04-13 11:06:40,971 - agents.base_agent - INFO - ProductManagerAgent executed for ticket TICKET-10A4649B
+2026-04-13 11:06:40,971 - agents.base_agent - INFO - Created spec_v1 in ticket TICKET-10A4649B
+2026-04-13 11:06:40,971 - state_machine.machine - INFO - Ticket TICKET-10A4649B: BACKLOG -> PLANNING (Agent: ProductManagerAgent)
+2026-04-13 11:06:40,972 - orchestrator - INFO - === ITERATION 2 ===
+2026-04-13 11:06:40,972 - orchestrator - INFO - Current state: PLANNING
+2026-04-13 11:06:40,972 - orchestrator - INFO - Executing PLANNING state
+2026-04-13 11:06:40,972 - agents.base_agent - INFO - PlannerAgent executed for ticket TICKET-10A4649B
+2026-04-13 11:06:40,972 - agents.base_agent - INFO - Created plan_v1 in ticket TICKET-10A4649B
+2026-04-13 11:06:40,972 - state_machine.machine - INFO - Ticket TICKET-10A4649B: PLANNING -> DEVELOPMENT (Agent: PlannerAgent)
+2026-04-13 11:06:40,972 - orchestrator - INFO - === ITERATION 3 ===
+2026-04-13 11:06:40,972 - orchestrator - INFO - Current state: DEVELOPMENT
+2026-04-13 11:06:40,972 - orchestrator - INFO - Executing DEVELOPMENT state
+2026-04-13 11:06:40,972 - agents.base_agent - INFO - DeveloperAgent executed for ticket TICKET-10A4649B
+2026-04-13 11:06:40,973 - agents.base_agent - INFO - Created code_v1 in ticket TICKET-10A4649B
+2026-04-13 11:06:40,973 - agents.base_agent - INFO - Created test_v1 in ticket TICKET-10A4649B
+2026-04-13 11:06:40,973 - state_machine.machine - INFO - Ticket TICKET-10A4649B: DEVELOPMENT -> REVIEW (Agent: DeveloperAgent)
+2026-04-13 11:06:40,973 - orchestrator - INFO - === ITERATION 4 ===
+2026-04-13 11:06:40,973 - orchestrator - INFO - Current state: REVIEW
+2026-04-13 11:06:40,973 - orchestrator - INFO - Executing REVIEW state
+2026-04-13 11:06:40,973 - agents.base_agent - INFO - ReviewerAgent executed for ticket TICKET-10A4649B
+2026-04-13 11:06:40,973 - orchestrator - INFO - Code approved - moving to DONE
+2026-04-13 11:06:40,973 - state_machine.machine - INFO - Ticket TICKET-10A4649B: REVIEW -> DONE (Agent: ReviewerAgent)
+2026-04-13 11:06:40,973 - orchestrator - INFO - Ticket reached DONE state
+2026-04-13 11:06:40,973 - agents.base_agent - INFO - EvaluatorAgent executed for ticket TICKET-10A4649B
+2026-04-13 11:06:40,974 - orchestrator - INFO - Sprint completed in 4 iterations
+2026-04-13 11:06:40,976 - orchestrator - INFO - Run saved to logs/RUN-5B0F67B1.json
+2026-04-13 11:06:54,759 - orchestrator - INFO - Orchestrator initialized with seed: 42
+2026-04-13 11:06:54,759 - orchestrator - INFO - Created ticket: TICKET-043ACE2C
+2026-04-13 11:06:54,760 - orchestrator - INFO - Started run: RUN-0E88446E for ticket: TICKET-043ACE2C
+2026-04-13 11:06:54,760 - orchestrator - INFO - === ITERATION 1 ===
+2026-04-13 11:06:54,760 - orchestrator - INFO - Current state: BACKLOG
+2026-04-13 11:06:54,760 - orchestrator - INFO - Executing BACKLOG state
+2026-04-13 11:06:54,760 - agents.base_agent - INFO - ProductManagerAgent executed for ticket TICKET-043ACE2C
+2026-04-13 11:06:54,760 - agents.base_agent - INFO - Created spec_v1 in ticket TICKET-043ACE2C
+2026-04-13 11:06:54,760 - state_machine.machine - INFO - Ticket TICKET-043ACE2C: BACKLOG -> PLANNING (Agent: ProductManagerAgent)
+2026-04-13 11:06:54,760 - orchestrator - INFO - === ITERATION 2 ===
+2026-04-13 11:06:54,761 - orchestrator - INFO - Current state: PLANNING
+2026-04-13 11:06:54,761 - orchestrator - INFO - Executing PLANNING state
+2026-04-13 11:06:54,761 - agents.base_agent - INFO - PlannerAgent executed for ticket TICKET-043ACE2C
+2026-04-13 11:06:54,761 - agents.base_agent - INFO - Created plan_v1 in ticket TICKET-043ACE2C
+2026-04-13 11:06:54,761 - state_machine.machine - INFO - Ticket TICKET-043ACE2C: PLANNING -> DEVELOPMENT (Agent: PlannerAgent)
+2026-04-13 11:06:54,761 - orchestrator - INFO - === ITERATION 3 ===
+2026-04-13 11:06:54,761 - orchestrator - INFO - Current state: DEVELOPMENT
+2026-04-13 11:06:54,761 - orchestrator - INFO - Executing DEVELOPMENT state
+2026-04-13 11:06:54,761 - agents.base_agent - INFO - DeveloperAgent executed for ticket TICKET-043ACE2C
+2026-04-13 11:06:54,761 - agents.base_agent - INFO - Created code_v1 in ticket TICKET-043ACE2C
+2026-04-13 11:06:54,761 - agents.base_agent - INFO - Created test_v1 in ticket TICKET-043ACE2C
+2026-04-13 11:06:54,761 - state_machine.machine - INFO - Ticket TICKET-043ACE2C: DEVELOPMENT -> REVIEW (Agent: DeveloperAgent)
+2026-04-13 11:06:54,762 - orchestrator - INFO - === ITERATION 4 ===
+2026-04-13 11:06:54,762 - orchestrator - INFO - Current state: REVIEW
+2026-04-13 11:06:54,762 - orchestrator - INFO - Executing REVIEW state
+2026-04-13 11:06:54,762 - agents.base_agent - INFO - ReviewerAgent executed for ticket TICKET-043ACE2C
+2026-04-13 11:06:54,762 - orchestrator - INFO - Code approved - moving to DONE
+2026-04-13 11:06:54,762 - state_machine.machine - INFO - Ticket TICKET-043ACE2C: REVIEW -> DONE (Agent: ReviewerAgent)
+2026-04-13 11:06:54,762 - orchestrator - INFO - Ticket reached DONE state
+2026-04-13 11:06:54,762 - agents.base_agent - INFO - EvaluatorAgent executed for ticket TICKET-043ACE2C
+2026-04-13 11:06:54,762 - orchestrator - INFO - Sprint completed in 4 iterations
+2026-04-13 11:06:54,764 - orchestrator - INFO - Run saved to logs/RUN-0E88446E.json
+2026-04-13 11:06:54,764 - orchestrator - INFO - Orchestrator initialized with seed: 42
+2026-04-13 11:06:54,764 - orchestrator - INFO - Created ticket: TICKET-71BE8308
+2026-04-13 11:06:54,764 - orchestrator - INFO - Started run: RUN-39BD836A for ticket: TICKET-71BE8308
+2026-04-13 11:06:54,765 - orchestrator - INFO - === ITERATION 1 ===
+2026-04-13 11:06:54,765 - orchestrator - INFO - Current state: BACKLOG
+2026-04-13 11:06:54,765 - orchestrator - INFO - Executing BACKLOG state
+2026-04-13 11:06:54,765 - agents.base_agent - INFO - ProductManagerAgent executed for ticket TICKET-71BE8308
+2026-04-13 11:06:54,765 - agents.base_agent - INFO - Created spec_v1 in ticket TICKET-71BE8308
+2026-04-13 11:06:54,765 - state_machine.machine - INFO - Ticket TICKET-71BE8308: BACKLOG -> PLANNING (Agent: ProductManagerAgent)
+2026-04-13 11:06:54,765 - orchestrator - INFO - === ITERATION 2 ===
+2026-04-13 11:06:54,765 - orchestrator - INFO - Current state: PLANNING
+2026-04-13 11:06:54,765 - orchestrator - INFO - Executing PLANNING state
+2026-04-13 11:06:54,765 - agents.base_agent - INFO - PlannerAgent executed for ticket TICKET-71BE8308
+2026-04-13 11:06:54,766 - agents.base_agent - INFO - Created plan_v1 in ticket TICKET-71BE8308
+2026-04-13 11:06:54,766 - state_machine.machine - INFO - Ticket TICKET-71BE8308: PLANNING -> DEVELOPMENT (Agent: PlannerAgent)
+2026-04-13 11:06:54,766 - orchestrator - INFO - === ITERATION 3 ===
+2026-04-13 11:06:54,766 - orchestrator - INFO - Current state: DEVELOPMENT
+2026-04-13 11:06:54,766 - orchestrator - INFO - Executing DEVELOPMENT state
+2026-04-13 11:06:54,766 - agents.base_agent - INFO - DeveloperAgent executed for ticket TICKET-71BE8308
+2026-04-13 11:06:54,766 - agents.base_agent - INFO - Created code_v1 in ticket TICKET-71BE8308
+2026-04-13 11:06:54,766 - agents.base_agent - INFO - Created test_v1 in ticket TICKET-71BE8308
+2026-04-13 11:06:54,766 - state_machine.machine - INFO - Ticket TICKET-71BE8308: DEVELOPMENT -> REVIEW (Agent: DeveloperAgent)
+2026-04-13 11:06:54,766 - orchestrator - INFO - === ITERATION 4 ===
+2026-04-13 11:06:54,766 - orchestrator - INFO - Current state: REVIEW
+2026-04-13 11:06:54,767 - orchestrator - INFO - Executing REVIEW state
+2026-04-13 11:06:54,767 - agents.base_agent - INFO - ReviewerAgent executed for ticket TICKET-71BE8308
+2026-04-13 11:06:54,767 - orchestrator - INFO - Code approved - moving to DONE
+2026-04-13 11:06:54,767 - state_machine.machine - INFO - Ticket TICKET-71BE8308: REVIEW -> DONE (Agent: ReviewerAgent)
+2026-04-13 11:06:54,767 - orchestrator - INFO - Ticket reached DONE state
+2026-04-13 11:06:54,767 - agents.base_agent - INFO - EvaluatorAgent executed for ticket TICKET-71BE8308
+2026-04-13 11:06:54,767 - orchestrator - INFO - Sprint completed in 4 iterations
+2026-04-13 11:06:54,768 - orchestrator - INFO - Run saved to logs/RUN-39BD836A.json
+2026-04-13 11:06:54,769 - orchestrator - INFO - Orchestrator initialized with seed: 42
+2026-04-13 11:06:54,769 - orchestrator - INFO - Created ticket: TICKET-6A74632B
+2026-04-13 11:06:54,769 - orchestrator - INFO - Started run: RUN-01A93FE3 for ticket: TICKET-6A74632B
+2026-04-13 11:06:54,769 - orchestrator - INFO - === ITERATION 1 ===
+2026-04-13 11:06:54,769 - orchestrator - INFO - Current state: BACKLOG
+2026-04-13 11:06:54,769 - orchestrator - INFO - Executing BACKLOG state
+2026-04-13 11:06:54,769 - agents.base_agent - INFO - ProductManagerAgent executed for ticket TICKET-6A74632B
+2026-04-13 11:06:54,769 - agents.base_agent - INFO - Created spec_v1 in ticket TICKET-6A74632B
+2026-04-13 11:06:54,769 - state_machine.machine - INFO - Ticket TICKET-6A74632B: BACKLOG -> PLANNING (Agent: ProductManagerAgent)
+2026-04-13 11:06:54,769 - orchestrator - INFO - === ITERATION 2 ===
+2026-04-13 11:06:54,770 - orchestrator - INFO - Current state: PLANNING
+2026-04-13 11:06:54,770 - orchestrator - INFO - Executing PLANNING state
+2026-04-13 11:06:54,770 - agents.base_agent - INFO - PlannerAgent executed for ticket TICKET-6A74632B
+2026-04-13 11:06:54,770 - agents.base_agent - INFO - Created plan_v1 in ticket TICKET-6A74632B
+2026-04-13 11:06:54,770 - state_machine.machine - INFO - Ticket TICKET-6A74632B: PLANNING -> DEVELOPMENT (Agent: PlannerAgent)
+2026-04-13 11:06:54,770 - orchestrator - INFO - === ITERATION 3 ===
+2026-04-13 11:06:54,770 - orchestrator - INFO - Current state: DEVELOPMENT
+2026-04-13 11:06:54,770 - orchestrator - INFO - Executing DEVELOPMENT state
+2026-04-13 11:06:54,770 - agents.base_agent - INFO - DeveloperAgent executed for ticket TICKET-6A74632B
+2026-04-13 11:06:54,770 - agents.base_agent - INFO - Created code_v1 in ticket TICKET-6A74632B
+2026-04-13 11:06:54,770 - agents.base_agent - INFO - Created test_v1 in ticket TICKET-6A74632B
+2026-04-13 11:06:54,770 - state_machine.machine - INFO - Ticket TICKET-6A74632B: DEVELOPMENT -> REVIEW (Agent: DeveloperAgent)
+2026-04-13 11:06:54,771 - orchestrator - INFO - === ITERATION 4 ===
+2026-04-13 11:06:54,771 - orchestrator - INFO - Current state: REVIEW
+2026-04-13 11:06:54,771 - orchestrator - INFO - Executing REVIEW state
+2026-04-13 11:06:54,771 - agents.base_agent - INFO - ReviewerAgent executed for ticket TICKET-6A74632B
+2026-04-13 11:06:54,771 - orchestrator - INFO - Code approved - moving to DONE
+2026-04-13 11:06:54,771 - state_machine.machine - INFO - Ticket TICKET-6A74632B: REVIEW -> DONE (Agent: ReviewerAgent)
+2026-04-13 11:06:54,771 - orchestrator - INFO - Ticket reached DONE state
+2026-04-13 11:06:54,771 - agents.base_agent - INFO - EvaluatorAgent executed for ticket TICKET-6A74632B
+2026-04-13 11:06:54,771 - orchestrator - INFO - Sprint completed in 4 iterations
+2026-04-13 11:06:54,772 - orchestrator - INFO - Run saved to logs/RUN-01A93FE3.json
+2026-04-13 11:06:54,772 - orchestrator - INFO - Orchestrator initialized with seed: 42
+2026-04-13 11:06:54,774 - orchestrator - INFO - Created ticket: TICKET-3F6163F8
+2026-04-13 11:06:54,774 - orchestrator - INFO - Started run: RUN-5BD30CE1 for ticket: TICKET-3F6163F8
+2026-04-13 11:06:54,774 - orchestrator - INFO - === ITERATION 1 ===
+2026-04-13 11:06:54,774 - orchestrator - INFO - Current state: BACKLOG
+2026-04-13 11:06:54,774 - orchestrator - INFO - Executing BACKLOG state
+2026-04-13 11:06:54,774 - agents.base_agent - INFO - ProductManagerAgent executed for ticket TICKET-3F6163F8
+2026-04-13 11:06:54,774 - agents.base_agent - INFO - Created spec_v1 in ticket TICKET-3F6163F8
+2026-04-13 11:06:54,774 - state_machine.machine - INFO - Ticket TICKET-3F6163F8: BACKLOG -> PLANNING (Agent: ProductManagerAgent)
+2026-04-13 11:06:54,774 - orchestrator - INFO - === ITERATION 2 ===
+2026-04-13 11:06:54,775 - orchestrator - INFO - Current state: PLANNING
+2026-04-13 11:06:54,775 - orchestrator - INFO - Executing PLANNING state
+2026-04-13 11:06:54,775 - agents.base_agent - INFO - PlannerAgent executed for ticket TICKET-3F6163F8
+2026-04-13 11:06:54,775 - agents.base_agent - INFO - Created plan_v1 in ticket TICKET-3F6163F8
+2026-04-13 11:06:54,775 - state_machine.machine - INFO - Ticket TICKET-3F6163F8: PLANNING -> DEVELOPMENT (Agent: PlannerAgent)
+2026-04-13 11:06:54,775 - orchestrator - INFO - === ITERATION 3 ===
+2026-04-13 11:06:54,775 - orchestrator - INFO - Current state: DEVELOPMENT
+2026-04-13 11:06:54,775 - orchestrator - INFO - Executing DEVELOPMENT state
+2026-04-13 11:06:54,775 - agents.base_agent - INFO - DeveloperAgent executed for ticket TICKET-3F6163F8
+2026-04-13 11:06:54,775 - agents.base_agent - INFO - Created code_v1 in ticket TICKET-3F6163F8
+2026-04-13 11:06:54,776 - agents.base_agent - INFO - Created test_v1 in ticket TICKET-3F6163F8
+2026-04-13 11:06:54,776 - state_machine.machine - INFO - Ticket TICKET-3F6163F8: DEVELOPMENT -> REVIEW (Agent: DeveloperAgent)
+2026-04-13 11:06:54,776 - orchestrator - INFO - === ITERATION 4 ===
+2026-04-13 11:06:54,776 - orchestrator - INFO - Current state: REVIEW
+2026-04-13 11:06:54,776 - orchestrator - INFO - Executing REVIEW state
+2026-04-13 11:06:54,776 - agents.base_agent - INFO - ReviewerAgent executed for ticket TICKET-3F6163F8
+2026-04-13 11:06:54,776 - orchestrator - INFO - Code approved - moving to DONE
+2026-04-13 11:06:54,776 - state_machine.machine - INFO - Ticket TICKET-3F6163F8: REVIEW -> DONE (Agent: ReviewerAgent)
+2026-04-13 11:06:54,776 - orchestrator - INFO - Ticket reached DONE state
+2026-04-13 11:06:54,776 - agents.base_agent - INFO - EvaluatorAgent executed for ticket TICKET-3F6163F8
+2026-04-13 11:06:54,777 - orchestrator - INFO - Sprint completed in 4 iterations
+2026-04-13 11:06:54,778 - orchestrator - INFO - Run saved to logs/RUN-5BD30CE1.json
+2026-04-13 11:06:54,778 - orchestrator - INFO - Orchestrator initialized with seed: 42
+2026-04-13 11:06:54,778 - orchestrator - INFO - Created ticket: TICKET-1213F504
+2026-04-13 11:06:54,778 - orchestrator - INFO - Started run: RUN-0CD30213 for ticket: TICKET-1213F504
+2026-04-13 11:06:54,779 - orchestrator - INFO - === ITERATION 1 ===
+2026-04-13 11:06:54,779 - orchestrator - INFO - Current state: BACKLOG
+2026-04-13 11:06:54,779 - orchestrator - INFO - Executing BACKLOG state
+2026-04-13 11:06:54,779 - agents.base_agent - INFO - ProductManagerAgent executed for ticket TICKET-1213F504
+2026-04-13 11:06:54,779 - agents.base_agent - INFO - Created spec_v1 in ticket TICKET-1213F504
+2026-04-13 11:06:54,779 - state_machine.machine - INFO - Ticket TICKET-1213F504: BACKLOG -> PLANNING (Agent: ProductManagerAgent)
+2026-04-13 11:06:54,779 - orchestrator - INFO - === ITERATION 2 ===
+2026-04-13 11:06:54,779 - orchestrator - INFO - Current state: PLANNING
+2026-04-13 11:06:54,779 - orchestrator - INFO - Executing PLANNING state
+2026-04-13 11:06:54,779 - agents.base_agent - INFO - PlannerAgent executed for ticket TICKET-1213F504
+2026-04-13 11:06:54,779 - agents.base_agent - INFO - Created plan_v1 in ticket TICKET-1213F504
+2026-04-13 11:06:54,780 - state_machine.machine - INFO - Ticket TICKET-1213F504: PLANNING -> DEVELOPMENT (Agent: PlannerAgent)
+2026-04-13 11:06:54,780 - orchestrator - INFO - === ITERATION 3 ===
+2026-04-13 11:06:54,780 - orchestrator - INFO - Current state: DEVELOPMENT
+2026-04-13 11:06:54,780 - orchestrator - INFO - Executing DEVELOPMENT state
+2026-04-13 11:06:54,780 - agents.base_agent - INFO - DeveloperAgent executed for ticket TICKET-1213F504
+2026-04-13 11:06:54,780 - agents.base_agent - INFO - Created code_v1 in ticket TICKET-1213F504
+2026-04-13 11:06:54,780 - agents.base_agent - INFO - Created test_v1 in ticket TICKET-1213F504
+2026-04-13 11:06:54,780 - state_machine.machine - INFO - Ticket TICKET-1213F504: DEVELOPMENT -> REVIEW (Agent: DeveloperAgent)
+2026-04-13 11:06:54,780 - orchestrator - INFO - === ITERATION 4 ===
+2026-04-13 11:06:54,780 - orchestrator - INFO - Current state: REVIEW
+2026-04-13 11:06:54,780 - orchestrator - INFO - Executing REVIEW state
+2026-04-13 11:06:54,780 - agents.base_agent - INFO - ReviewerAgent executed for ticket TICKET-1213F504
+2026-04-13 11:06:54,781 - orchestrator - INFO - Code approved - moving to DONE
+2026-04-13 11:06:54,781 - state_machine.machine - INFO - Ticket TICKET-1213F504: REVIEW -> DONE (Agent: ReviewerAgent)
+2026-04-13 11:06:54,781 - orchestrator - INFO - Ticket reached DONE state
+2026-04-13 11:06:54,781 - agents.base_agent - INFO - EvaluatorAgent executed for ticket TICKET-1213F504
+2026-04-13 11:06:54,781 - orchestrator - INFO - Sprint completed in 4 iterations
+2026-04-13 11:06:54,782 - orchestrator - INFO - Run saved to logs/RUN-0CD30213.json
